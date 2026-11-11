@@ -185,7 +185,7 @@
         flex-shrink: 0;
       }
       .hero-thumb {
-        background-color: #b3b3b3;
+        background-color: transparent;
         border-radius: 15px;
         height: 108px;
         display: flex;
@@ -209,7 +209,7 @@
       }
 
       .hero-main-image {
-        background-color: #b3b3b3;
+        background-color: transparent;
         border-radius: 40px;
         width: 600px;
         flex-shrink: 0;
@@ -1031,7 +1031,7 @@
       /* ==========================================================================
          ✅ 모바일 적응형 (Max-width: 768px)
          ========================================================================== */
-      @media (max-width: 768px) {
+            @media (max-width: 768px) {
         :root {
           --max: 100%;
         }
@@ -1096,14 +1096,31 @@
           border-radius: 10px !important;
           box-sizing: border-box !important;
           overflow: hidden !important;
+          background-color: transparent !important;
+        }
+        .hero-thumb img {
+          width: 100% !important;
+          height: 100% !important;
+          object-fit: cover !important;
+          border-radius: 10px !important;
+          display: block !important;
         }
         .hero-main-image {
           width: 100% !important;
           max-width: 100%;
           height: auto !important;
           aspect-ratio: 1 / 1;
-          border-radius: 28px;
+          border-radius: 28px !important;
           order: 1; /* 제일 위로 */
+          overflow: hidden !important;
+          background-color: transparent !important;
+        }
+        .hero-main-image img {
+          width: 100% !important;
+          height: 100% !important;
+          object-fit: cover !important;
+          border-radius: 28px !important;
+          display: block !important;
         }
         .hero-info {
           padding-left: 0;
@@ -1215,7 +1232,6 @@
           height: 48px !important;
         }
       }
-
       /* ── 브레드크럼 ── */
       .breadcrumb-bar {
         background: #f2f7f9;
