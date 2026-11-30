@@ -1183,12 +1183,23 @@
         /* 상세 이미지 반응형 */
         .detail-images {
           width: 100%;
+          border-radius: 12px;
+          overflow: hidden;
         }
         .detail-images img {
           width: 100% !important;
           max-width: 100% !important;
           height: auto !important;
-          border-radius: 12px;
+          border-radius: 0;
+          display: block;
+        }
+        .detail-images img:first-of-type {
+          border-top-left-radius: 12px;
+          border-top-right-radius: 12px;
+        }
+        .detail-images img:last-of-type {
+          border-bottom-left-radius: 12px;
+          border-bottom-right-radius: 12px;
         }
 
         /* ── 리뷰 사이드바 모바일 숨김 및 가림 완벽 방지 ── */
@@ -1492,12 +1503,12 @@
 
       <!-- ★ [수정 13] 하단 작품 세부 이미지들 -->
       <div class="detail-images">
-        <img src="ㅎ_심가애/심가애_상세1.webp" alt="작품 세부 이미지 1" />
-        <!-- <img src="작품세부페이지/2.png" alt="작품 세부 이미지 2" />
-        <img src="작품세부페이지/3.png" alt="작품 세부 이미지 3" />
-        <img src="작품세부페이지/4.png" alt="작품 세부 이미지 4" />
-        <img src="작품세부페이지/5.png" alt="작품 세부 이미지 5" />
-        -->
+        <img src="작품 상세페이지/심가애/심가애(편지)_1-1.png" alt="작품 세부 이미지 1" />
+        <img src="작품 상세페이지/심가애/심가애(편지)_1-2.png" alt="작품 세부 이미지 2" />
+        <img src="작품 상세페이지/심가애/심가애(편지)_1-3.png" alt="작품 세부 이미지 3" />
+        <img src="작품 상세페이지/심가애/심가애(편지)_1-4.png" alt="작품 세부 이미지 4" />
+        <img src="작품 상세페이지/심가애/심가애(편지)_1-5.png" alt="작품 세부 이미지 5" />
+        <img src="작품 상세페이지/심가애/심가애(편지)_1-6.png" alt="작품 세부 이미지 6" />
       </div>
     </main>
 
